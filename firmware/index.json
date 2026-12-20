@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-20T23:12:06Z",
+  "published": "2026-12-20T23:19:27Z",
   "firmware": [
     {
       "product": "0x0101",
@@ -17,6 +17,24 @@
       "notes": "Fuel pressure auto-tune, steadier live data and CAN replies under load, clearer storage faults. Bench test build.",
       "channel": "stable",
       "method": "link"
+    },
+    {
+      "product": "0x0101",
+      "name": "RXD PDM20R",
+      "version": "0.3.3",
+      "hw_revs": [
+        "C"
+      ],
+      "protocol": 1,
+      "min_suite": "0.4.0",
+      "url": "https://raw.githubusercontent.com/RXDPerformance/suite-releases/main/firmware/racing_pdm-0.3.3.rxfw",
+      "sha256": "2a4cb2d47e4bc6fc04becb96dd83448868784eb2c4086eab27ca262c41191781",
+      "size": 435588,
+      "notes": "PDM20R firmware: find arm-none-eabi-gcc on PATH when no ~/opt toolchain (CI)",
+      "channel": "stable",
+      "method": "link",
+      "signed": true,
+      "key_id": 1
     },
     {
       "product": "0x0102",
