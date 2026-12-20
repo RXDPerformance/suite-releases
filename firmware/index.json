@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-20T22:21:54Z",
+  "published": "2026-12-20T23:12:06Z",
   "firmware": [
     {
       "product": "0x0101",
@@ -44,14 +44,15 @@
         "A"
       ],
       "protocol": 1,
-      "min_suite": "0.3.0",
-      "url": "https://raw.githubusercontent.com/RXDPerformance/suite-releases/main/firmware/cwa400-0.5.1.bin",
-      "sha256": "b95d8ef0aead4a70dbe0903b1cb89f3e35524f618306102f92d07ffe5d01025d",
-      "size": 34132,
-      "notes": "Settings saves no longer disturb the pump's LIN timing; smoother main loop. Bench test build.",
+      "min_suite": "0.4.0",
+      "url": "https://raw.githubusercontent.com/RXDPerformance/suite-releases/main/firmware/cwa400-0.5.1.rxfw",
+      "sha256": "3357b9713bb098b47097e44048b5390415b09eaa8458bf2bc97df564e6433cbb",
+      "size": 34920,
+      "notes": "CWA400 firmware release: find arm-none-eabi-gcc on PATH, build the target in CI",
       "channel": "stable",
       "method": "dfu",
-      "address": "0x08000000"
+      "signed": true,
+      "key_id": 1
     }
   ]
 }
