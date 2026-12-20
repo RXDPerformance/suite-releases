@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "published": "2026-12-20T20:29:07Z",
+  "firmware": [
+    {
+      "product": "0x0101",
+      "name": "RXD PDM20R",
+      "version": "0.3.2",
+      "hw_revs": [
+        "C"
+      ],
+      "protocol": 1,
+      "min_suite": "0.3.0",
+      "url": "https://raw.githubusercontent.com/RXDPerformance/suite-releases/main/firmware/racing_pdm-0.3.2.rxfw",
+      "sha256": "f67a817a56c9d36165b4fd1cb777d792531243ce039b689a4cd9ace1fc96b5ee",
+      "size": 415068,
+      "notes": "Fuel pressure auto-tune, steadier live data and CAN replies under load, clearer storage faults. Bench test build.",
+      "channel": "stable",
+      "method": "link"
+    },
+    {
+      "product": "0x0201",
+      "name": "CWA400 controller",
+      "version": "0.5.1",
+      "hw_revs": [
+        "A"
+      ],
+      "protocol": 1,
+      "min_suite": "0.3.0",
+      "url": "https://raw.githubusercontent.com/RXDPerformance/suite-releases/main/firmware/cwa400-0.5.1.bin",
+      "sha256": "b95d8ef0aead4a70dbe0903b1cb89f3e35524f618306102f92d07ffe5d01025d",
+      "size": 34132,
+      "notes": "Settings saves no longer disturb the pump's LIN timing; smoother main loop. Bench test build.",
+      "channel": "stable",
+      "method": "dfu",
+      "address": "0x08000000"
+    }
+  ]
+}
