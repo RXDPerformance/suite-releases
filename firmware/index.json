@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-20T20:29:07Z",
+  "published": "2026-12-20T22:21:54Z",
   "firmware": [
     {
       "product": "0x0101",
@@ -17,6 +17,24 @@
       "notes": "Fuel pressure auto-tune, steadier live data and CAN replies under load, clearer storage faults. Bench test build.",
       "channel": "stable",
       "method": "link"
+    },
+    {
+      "product": "0x0102",
+      "name": "RXD PDM14",
+      "version": "0.1.0",
+      "hw_revs": [
+        "A"
+      ],
+      "protocol": 1,
+      "min_suite": "0.4.0",
+      "url": "https://raw.githubusercontent.com/RXDPerformance/suite-releases/main/firmware/pdm14-0.1.0.rxfw",
+      "sha256": "0b33ffa56aa33e501c1c0582e67432885fbc5a1f5596c7347e1127061ec85e06",
+      "size": 66124,
+      "notes": "Firmware release: use the release environment; simulator builds on Linux",
+      "channel": "stable",
+      "method": "dfu",
+      "signed": true,
+      "key_id": 1
     },
     {
       "product": "0x0201",
