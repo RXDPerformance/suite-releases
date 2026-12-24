@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-24T17:26:02Z",
+  "published": "2026-12-24T17:28:52Z",
   "firmware": [
     {
       "product": "0x0101",
@@ -85,6 +85,24 @@
       "sha256": "3357b9713bb098b47097e44048b5390415b09eaa8458bf2bc97df564e6433cbb",
       "size": 34920,
       "notes": "CWA400 firmware release: find arm-none-eabi-gcc on PATH, build the target in CI",
+      "channel": "stable",
+      "method": "dfu",
+      "signed": true,
+      "key_id": 1
+    },
+    {
+      "product": "0x0201",
+      "name": "CWA400 controller",
+      "version": "0.5.2",
+      "hw_revs": [
+        "B"
+      ],
+      "protocol": 1,
+      "min_suite": "0.4.0",
+      "url": "https://raw.githubusercontent.com/RXDPerformance/suite-releases/main/firmware/cwa400-0.5.2.rxfw",
+      "sha256": "c25a05ceb9b5e12c23c1496040600503499bb2d2f5c03ce75633e66c08b1ac1a",
+      "size": 34808,
+      "notes": "Bench test build, not yet run on a real board. For the final board (rev B, 16 MHz crystal) only. Reports a fault when the chip's production settings, including the low-voltage reset, are missing.",
       "channel": "stable",
       "method": "dfu",
       "signed": true,
