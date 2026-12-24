@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-20T23:19:27Z",
+  "published": "2026-12-24T17:26:02Z",
   "firmware": [
     {
       "product": "0x0101",
@@ -31,6 +31,24 @@
       "sha256": "2a4cb2d47e4bc6fc04becb96dd83448868784eb2c4086eab27ca262c41191781",
       "size": 435588,
       "notes": "PDM20R firmware: find arm-none-eabi-gcc on PATH when no ~/opt toolchain (CI)",
+      "channel": "stable",
+      "method": "link",
+      "signed": true,
+      "key_id": 1
+    },
+    {
+      "product": "0x0101",
+      "name": "RXD PDM20R",
+      "version": "0.4.0",
+      "hw_revs": [
+        "C"
+      ],
+      "protocol": 1,
+      "min_suite": "0.4.0",
+      "url": "https://raw.githubusercontent.com/RXDPerformance/suite-releases/main/firmware/racing_pdm-0.4.0.rxfw",
+      "sha256": "bc902f2530f91c79bfaf032d2d8aaba37a56ebbed499e7329694a36090391719",
+      "size": 439868,
+      "notes": "Bench test build, not yet run on a real board. Motor outputs brake before reversing and ramp up gently, which protects the 12 V supply. The OBD reader can handle low byte first values (VW DSG). Clock set for the final board's 12 MHz crystal, plus a backup watchdog and low-voltage reset.",
       "channel": "stable",
       "method": "link",
       "signed": true,
