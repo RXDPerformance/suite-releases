@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "published": "2026-12-24T17:28:52Z",
+  "published": "2026-12-24T17:32:12Z",
   "firmware": [
     {
       "product": "0x0101",
@@ -67,6 +67,24 @@
       "sha256": "0b33ffa56aa33e501c1c0582e67432885fbc5a1f5596c7347e1127061ec85e06",
       "size": 66124,
       "notes": "Firmware release: use the release environment; simulator builds on Linux",
+      "channel": "stable",
+      "method": "dfu",
+      "signed": true,
+      "key_id": 1
+    },
+    {
+      "product": "0x0102",
+      "name": "RXD PDM14",
+      "version": "0.2.0",
+      "hw_revs": [
+        "E"
+      ],
+      "protocol": 1,
+      "min_suite": "0.5.0",
+      "url": "https://raw.githubusercontent.com/RXDPerformance/suite-releases/main/firmware/pdm14-0.2.0.rxfw",
+      "sha256": "30213adcdf26a853aaf0c0b4a45823de49b715ecd9dbbb9f430bc4f646f6bdbf",
+      "size": 74988,
+      "notes": "Bench test build, not for use in a car yet and not yet run on a real board. For rev E boards only. New pin layout with OUT1-14 and IN1-7, three motor pairs, 100 A total limit, PWM up to 200 Hz, stronger overload protection, and recovery by itself after battery dips such as cranking. Needs Suite 0.5.0.",
       "channel": "stable",
       "method": "dfu",
       "signed": true,
